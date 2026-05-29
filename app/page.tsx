@@ -34,6 +34,15 @@ const lessonMaterials = [
     date: "2026.03.19",
     views: 178,
   },
+  {
+    id: 4,
+    title: "VI단원 CAD 핵심 슬라이드",
+    description: "기초제도 CAD 핵심 개념 24슬라이드",
+    link: "https://educational-slide-deck.vercel.app",
+    subject: "기초제도",
+    date: "2026.05.29",
+    views: 0,
+  },
 ]
 
 const assessmentMaterials = [
